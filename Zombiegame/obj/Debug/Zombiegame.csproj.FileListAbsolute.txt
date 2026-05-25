@@ -1,0 +1,16 @@
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\bin\Debug\Zombiegame.exe.config
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\bin\Debug\Zombiegame.exe
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\bin\Debug\Zombiegame.pdb
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.csproj.AssemblyReference.cache
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.Form1.resources
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.Properties.Resources.resources
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.csproj.GenerateResource.cache
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.csproj.CoreCompileInputs.cache
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.exe
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.pdb
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.MainPage.resources
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\bin\Debug\Guna.UI2.dll
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.csproj.Up2Date
+C:\Users\MR NoN\Desktop\Zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.Instruction.resources
+C:\Users\User\Desktop\zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.exe
+C:\Users\User\Desktop\zombie\Zombiegame\Zombiegame\obj\Debug\Zombiegame.pdb
